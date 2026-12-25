@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">phone-skydive</string>
+    <string name="accessibility_description">Reads the screen so phone-skydive can tap and type what you ask. Banking apps are blocked, and send, pay or delete always ask first.</string>
+</resources>
